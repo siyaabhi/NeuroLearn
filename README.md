@@ -10,7 +10,6 @@ NeuroLearn is a personalized assistive learning platform designed to support chi
 - Interactive lessons and educational games  
 - Calm Zone with focus tools, breathing exercises, and relaxation activities  
 - Secure Login & Signup system  
-- Progress tracking and engagement-based learning  
 - Child-friendly UI with accessible design  
 
 ---
